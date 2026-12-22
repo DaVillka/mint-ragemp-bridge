@@ -1,0 +1,13 @@
+graphify-out/
+.venv/
+.vs/
+.vscode/
+node_modules/
+**/bin/
+**/obj/
+/ragemp-bridge/prepared/
+*.user
+*.log
+*.zip
+.env
+.env.*

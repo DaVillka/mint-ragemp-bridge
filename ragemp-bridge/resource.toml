@@ -1,0 +1,39 @@
+type = 'js'
+main = 'start-server.js'
+client_main = 'prepared/client.js'
+# BEGIN GENERATED CLIENT FILES
+client_files = [
+    "browser-rpc.js",
+    "cameras.js",
+    "cef.js",
+    "chat-client.js",
+    "chat/app.js",
+    "chat/index.html",
+    "chat/style.css",
+    "client.js",
+    "commonjs.js",
+    "dummies.js",
+    "entities.js",
+    "game-audio.js",
+    "game-hud.js",
+    "game-physics.js",
+    "game-world.js",
+    "invoker.js",
+    "label-occlusion.js",
+    "nametags.js",
+    "native-aliases.generated.js",
+    "native-api.js",
+    "native-map.generated.js",
+    "platform-client.js",
+    "prepared/cef-bootstrap.js",
+    "prepared/client.js",
+    "prepared/client_packages/index.js",
+    "prepared/client_packages/ui/index.html",
+    "raycasting.js",
+    "screenshot/index.html",
+    "screenshot/viewer.js",
+    "shared.js",
+    "voice-client.js",
+    "world-client.js",
+]
+# END GENERATED CLIENT FILES

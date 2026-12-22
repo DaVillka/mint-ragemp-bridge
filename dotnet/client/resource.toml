@@ -1,0 +1,7 @@
+type = 'js'
+main = 'client-host.js'
+client_main = 'prepared/client.js'
+deps = ['rage-example']
+# BEGIN GENERATED CLIENT FILES
+client_files = []
+# END GENERATED CLIENT FILES

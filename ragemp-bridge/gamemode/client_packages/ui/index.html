@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>MiNT RAGE API example</title>
+    <style>
+        body { font: 20px system-ui; color: #e4fff2; background: transparent; }
+        main { margin: 10vh auto; max-width: 32rem; padding: 2rem; background: #15241f; border-radius: 1rem; }
+        button { font: inherit; padding: .6rem 1rem; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>MiNT Multiplayer</h1>
+        <p id="message">Connecting browser API…</p>
+        <button id="ping" type="button">Send event</button>
+        <p>Press F7 again to close.</p>
+    </main>
+    <script>
+        mp.events.add('bridge:message', message => {
+            document.querySelector('#message').textContent = message;
+        });
+        document.querySelector('#ping').addEventListener('click', () => mp.trigger('bridge:browserPing'));
+    </script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "@mint/ragemp-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node prepare.mjs",
+    "check": "node prepare.mjs --check",
+    "check:resource": "node prepare.mjs --check"
+  }
+}

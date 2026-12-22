@@ -1,0 +1,6 @@
+<Project>
+  <ItemGroup>
+    <Reference Include="Mint.Server.Sdk" HintPath="$(MSBuildThisFileDirectory)lib/Mint.Server.Sdk.dll" Private="false" />
+    <Reference Include="Newtonsoft.Json" HintPath="$(MSBuildThisFileDirectory)lib/Newtonsoft.Json.dll" Private="true" />
+  </ItemGroup>
+</Project>
